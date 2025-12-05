@@ -1,0 +1,41 @@
+Proceso 0 de 4: ¡Hola Mundo MPI!
+Proceso 1 de 4: ¡Hola Mundo MPI!
+Proceso 2 de 4: ¡Hola Mundo MPI!
+Proceso 3 de 4: ¡Hola Mundo MPI!
+
+=== SISTEMA MPI ===
+Procesos totales: 4
+Implementación: MPI REAL
+Proceso maestro: 0
+
+=== MULTIPLICACIÓN PARALELA MPI - SEMANA 2 ===
+Tamaño de matriz: 8x8
+Procesos MPI: 4
+Matrices creadas exitosamente
+
+🔴 EJECUTANDO MULTIPLICACIÓN SECUENCIAL...
+Tiempo secuencial: 0.000001 segundos
+
+🟡 EJECUTANDO MULTIPLICACIÓN MPI SCATTER...
+Tiempo MPI Scatter: 0.000089 segundos
+Verificación Scatter: ✓ EXITOSA
+
+🟡 EJECUTANDO MULTIPLICACIÓN MPI BROADCAST...
+Tiempo MPI Broadcast: 0.000013 segundos
+Verificación Broadcast: ✓ EXITOSA
+
+=== ANÁLISIS DE RENDIMIENTO ===
+Speedup Scatter: 0.01x
+Speedup Broadcast: 0.05x
+Suma elementos - Secuencial: 1444944.267175
+Suma elementos - Scatter:    1444944.267175
+
+=== SEMANA 2 COMPLETADA ===
+Resumen MPI Paralelo:
+- Implementadas 2 estrategias MPI: Scatter/Gather y Broadcast
+- Tamaño de matriz: 8x8
+- Procesos utilizados: 4
+- Verificación numérica incluida
+- Análisis de speedup realizado
+BENCHMARK COMPLETADO
+BENCHMARK COMPLETADO

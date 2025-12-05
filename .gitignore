@@ -1,0 +1,38 @@
+# ============================================================================
+# GIT IGNORE FILES
+# ============================================================================
+
+# Executables
+matrix_multiply
+*.exe
+*.out
+
+# Object files
+*.o
+*.obj
+
+# Build directories
+build/
+dist/
+*.dSYM/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.csv
+*.png
+
+# Generated results
+results/
+performance_data_*
+
